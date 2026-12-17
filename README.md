@@ -7,6 +7,14 @@
 
 柏崎剛によるユニバーサルSEOサイトマッププラグイン。投稿タイプ別のサイトマップ、画像・動画サイトマップ、Googleニュースサイトマップに対応。大規模サイト向けの自動分割機能とGZIP圧縮を搭載。
 
+## 動画で見る
+
+同じ取材記事を例に、WordPress標準のサイトマップと、画像や動画の情報を加えたXMLを見比べます。Googleニュース用に記事の種類を選ぶ方法や、公開後に見出しを直したときの変化も実演します。
+
+<a href="https://youtu.be/WZXSL3azOVw"><img src="docs/images/youtube-demo.jpg" alt="Kashiwazaki SEO Universal Sitemap の使い方をYouTubeで見る（5分23秒）" width="640"></a>
+
+[▶ YouTubeで動画を見る（5分23秒）](https://youtu.be/WZXSL3azOVw)
+
 ## 主な機能
 
 ### ✨ コア機能
